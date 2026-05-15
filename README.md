@@ -137,18 +137,6 @@ grounding scaffolding, and citation parsing.
 # from the project root, after installing backend dependencies
 python -m unittest discover -s tests
 
-cd frontend
-npm run test        # eslint + TypeScript check
-npm run build       # production build
-```
-
-### Submission hygiene
-
-The repository should be committed from the project root (`ai-engineer-1/`),
-not from `frontend/`, so the backend, samples, Docker setup, and root README
-are included together. Generated state is ignored by the root `.gitignore`:
-`.data/`, `backend/.venv/`, `frontend/node_modules/`, `frontend/.next/`,
-Python caches, and local environment files.
 
 ## Switching LLM providers
 
