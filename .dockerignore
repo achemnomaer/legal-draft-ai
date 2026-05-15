@@ -1,0 +1,15 @@
+.git
+.data
+backend/.env
+backend/.venv
+backend/__pycache__
+samples/__pycache__
+frontend/.git
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/coverage
+frontend/*.tsbuildinfo
+**/__pycache__
+**/*.pyc
+**/.DS_Store

@@ -1,0 +1,33 @@
+# Direct dependencies only. Pip resolves the rest. Versions reflect the
+# upgraded stack (Nov 2025+). Use a fresh venv when bumping any of these:
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+
+# Web server
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.28
+python-dotenv==1.2.2
+
+# Data layer
+pydantic==2.13.4
+sqlmodel==0.0.38
+
+# Document parsing / OCR  (also needs the `tesseract` system binary;
+#   on Linux: `sudo apt install tesseract-ocr`,
+#   on macOS: `brew install tesseract`)
+PyMuPDF==1.27.2.3
+pytesseract==0.3.13
+pillow==12.2.0
+
+# Vector DB + embeddings
+chromadb==1.5.9
+sentence-transformers==5.5.0
+
+# Hybrid retrieval (lexical scorer paired with dense embeddings via RRF)
+rank-bm25==0.2.2
+
+# LLM providers
+groq==1.2.0
+# Gemini uses the official REST API through httpx.
+httpx==0.28.1
