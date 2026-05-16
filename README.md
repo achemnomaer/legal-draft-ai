@@ -68,7 +68,7 @@ uvicorn backend.main:app --reload --port 8000 --app-dir ..
 The first request will download the `all-MiniLM-L6-v2` sentence-transformers
 model (~90 MB) and create `.data/` for ChromaDB and SQLite.
 
-> Run uvicorn from the **project root** (`ai-engineer-1/`) so that the
+> Run uvicorn from the **project root** so that the
 > `backend` package import path works. Example from project root:
 > `uvicorn backend.main:app --reload --port 8000`.
 
@@ -282,7 +282,7 @@ with appropriate HTTP status codes.
 ## Project layout
 
 ```
-ai-engineer-1/
+(root)/
 ├── backend/
 │   ├── Dockerfile
 │   ├── main.py
